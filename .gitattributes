@@ -1,0 +1,4 @@
+# PowerShell 5.1 은 BOM 없는 비ASCII .ps1 을 ANSI 로 읽어 깨뜨린다.
+# BOM 은 내용이라 git 이 건드리지 않지만, 줄바꿈은 고정해 둔다.
+*.ps1 text eol=crlf
+*.sh  text eol=lf
